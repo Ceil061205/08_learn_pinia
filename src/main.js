@@ -1,4 +1,6 @@
 import { createApp } from 'vue'
 import App from './App.vue'
+import pinia from './stores/index.js'
 
-createApp(App).mount('#app')
+
+createApp(App).use(pinia).mount('#app')
